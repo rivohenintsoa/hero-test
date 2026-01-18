@@ -6,7 +6,7 @@ export default function HeroAction() {
     <div className="flex flex-col sm:flex-row gap-6 justify-center items-center relative">
       
       {/* Wrapper RELATIVE + GROUP */}
-      <div className="relative group">
+      <div className="relative group mb-10 md:mb-0">
         
         {/* Bouton principal */}
         <button className="
@@ -28,7 +28,7 @@ export default function HeroAction() {
           transition-all duration-300 ease-out
           group-hover:-translate-y-2
           group-hover:rotate-3
-          group-hover:scale-105
+          group-hover:scale-105 
         ">
           <Image
             src="/3_Un_Ptit_Click.png"
@@ -50,7 +50,7 @@ export default function HeroAction() {
         hover:bg-emerald-400 hover:text-zinc-900
         hover:-translate-y-0.5
         hover:shadow-md
-        cursor-pointer mt-10 md:pt-0
+        cursor-pointer
       ">
         Découvrir nos projets
         <HiArrowDown className="text-lg" />
